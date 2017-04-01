@@ -1,0 +1,1 @@
+We are providing Cognos Tm1 online training throughout all over the world in India and USA.We provide a Certification to become a professional in Cognos Tm1.Enroll now for [Cognos Tm1 Online Training | Cognos Tm1 online Course ](https://onlineitguru.com/cognos-tm1-online-training-placement-html.html)
