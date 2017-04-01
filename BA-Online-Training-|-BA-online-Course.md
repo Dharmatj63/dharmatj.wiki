@@ -1,0 +1,1 @@
+BA (Business Analyst) is one of the leading platforms in many industries.And we are providing BA online training .we are providing [BA Online Training | BA online Course ](https://onlineitguru.com/ba-online-training-placement.html) with placement.Check out now OnlineITGuru for Enquiries.
