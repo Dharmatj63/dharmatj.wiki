@@ -1,0 +1,1 @@
+It is an open source framework and it was developed by apache software foundation.And it is one and the only framework for big data.You can check it out for [Hadoop Admin Online Training | Hadoop Admin online Course ](https://onlineitguru.com/hadoop-admin-online-training-placement.html)
