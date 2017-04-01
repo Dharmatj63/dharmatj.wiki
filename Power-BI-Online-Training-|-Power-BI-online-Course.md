@@ -1,0 +1,1 @@
+Get  High Performance of computing by learning [Power BI Online Training | Power BI online Course ](http://onlineitguru.com/power-bi-online-training-placement.html) with 7 years experience trainer in Onlineitguru with Real time Projects and certification.
