@@ -1,0 +1,1 @@
+Microstrategy is one of the leading and trending Technology and we are giving training in MicroStrategy platform.we are providing course all over the global through online.Enroll now on Onlineitguru for [MicroStrategy Online Training | MicroStrategy online Course ](https://onlineitguru.com/microstrategy-online-training-placement.html)
