@@ -1,0 +1,1 @@
+Onlineitguru provides [Biztalk Online Training | Biztalk online Course ](https://onlineitguru.com/biztalk-online-training.html)  (BT) and it is a Microsoft’s industry platform and with deliver business action point with Real time Projects, Certification and Training material.
