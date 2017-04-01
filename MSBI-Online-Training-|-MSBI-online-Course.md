@@ -1,0 +1,1 @@
+MSBI (Microsoft business intelligence) used for business intelligence.It used in may industries as a data mining queries.And we are providing online training and placement.Enroll now to OnlineITguru for [MSBI Online Training | MSBI online Course ](https://onlineitguru.com/msbi-online-training-placement.html)
